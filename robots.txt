@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://mks-zakaria.github.io/truss/sitemap.xml
+Sitemap: https://mks-zakaria.github.io/kalimat/sitemap.xml
